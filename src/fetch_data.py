@@ -13,7 +13,7 @@ API_KEY = os.getenv("COINGECKO_API_KEY")
 def fetch_data():
    
 
-    url = "https://api.coingecko.com/api/v3/"
+    url = "https://api.coingecko.com/api/v3/coins/markets"
 
     params = {
         "vs_currency": "usd",
